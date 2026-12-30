@@ -1,0 +1,4 @@
+# The scorer, query rewriter and HTTP client use only the Python standard library.
+huggingface_hub>=0.34
+ijson>=3.3
+numpy>=1.24
